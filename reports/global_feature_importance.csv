@@ -1,0 +1,65 @@
+feature,mean_abs_shap,mean_signed_shap,model_importance
+Checking Account Status: No checking account,0.08681,-0.01619,0.14419
+Checking Account Status: < 0 DM,0.0526,-0.01751,0.08423
+Loan Duration (Months),0.03859,-0.00747,0.06887
+Savings Account / Bonds: < 100 DM,0.03316,-0.00512,0.0479
+Credit History: Critical account / other credits existing,0.02775,-0.0029,0.03882
+Age-to-Loan-Duration Ratio,0.0184,-0.00383,0.04768
+Property Ownership: Real estate,0.01497,-0.00282,0.0208
+Savings Account / Bonds: Unknown / no savings account,0.01453,-0.00311,0.02254
+Monthly Payment Estimate (DM/mo),0.01363,-0.00431,0.03827
+Loan Purpose: Radio / television,0.01251,-0.00463,0.01892
+Other Installment Plans: None,0.01131,-0.00304,0.01804
+Personal Status & Sex: Male: single,0.01063,-0.00315,0.01569
+Credit Amount (DM),0.01058,-0.0017,0.03843
+Loan Purpose: Car (new),0.00998,-0.00434,0.01531
+Employment Duration: < 1 year,0.00985,-0.00298,0.01544
+Checking Account Status: 0 - 200 DM,0.00973,-0.00331,0.02287
+Housing: Own,0.0097,-0.00159,0.0123
+Personal Status & Sex: Female: divorced / separated / married,0.00967,-0.00216,0.01563
+Installment Rate (% of Income),0.00899,-0.00059,0.02158
+Other Installment Plans: Bank,0.00896,-0.00142,0.01781
+Property Ownership: Unknown / no property,0.00821,-0.00193,0.01122
+Credit per Existing Credit Line,0.00731,-0.00061,0.03396
+Employment Duration: 4 - 7 years,0.00665,-0.00118,0.01091
+Telephone Registered: None,0.00654,-0.00182,0.01178
+"Telephone Registered: Yes, registered",0.00571,-0.00139,0.0093
+Age (Years),0.00494,-0.00085,0.02312
+Loan Purpose: Car (used),0.00487,-0.00018,0.00749
+Housing: Rent,0.00438,-0.00144,0.00723
+Job Category: Skilled employee / official,0.00336,-0.00178,0.01132
+Loan Purpose: Education,0.00276,-0.00074,0.00492
+Years at Current Residence,0.00264,-0.00092,0.01206
+Credit History: Existing credits paid back duly till now,0.00259,-0.00125,0.01292
+Savings Account / Bonds: 100 - 500 DM,0.00253,-0.00157,0.00615
+Property Ownership: Building society savings / life insurance,0.00234,-0.00082,0.00773
+Checking Account Status: >= 200 DM / salary assignment,0.00232,-0.00063,0.00687
+Credit History: No credits taken / all paid back duly,0.00225,-0.00099,0.00498
+Property Ownership: Car or other,0.00211,-0.0008,0.00712
+Other Debtors / Guarantors: Guarantor,0.00176,-0.00089,0.00435
+Existing Credits at Bank,0.00176,-3e-05,0.00723
+Job Category: Management / self-employed / highly qualified,0.00176,-0.00074,0.00591
+Employment Duration: >= 7 years,0.00163,-0.00048,0.00504
+Other Debtors / Guarantors: None,0.00162,-0.00066,0.00517
+Credit History: Delay in paying off in the past,0.00149,-0.0006,0.00528
+Job Category: Unskilled - resident,0.00147,-0.00109,0.00617
+Employment Duration: 1 - 4 years,0.00145,-0.0008,0.00704
+Loan Purpose: Furniture / equipment,0.00136,-0.00071,0.00533
+Savings Account / Bonds: 500 - 1000 DM,0.00124,-0.00028,0.00331
+Number of Dependents,0.00113,-0.00034,0.0029
+Savings Account / Bonds: >= 1000 DM,0.00108,-3e-05,0.00342
+Personal Status & Sex: Male: divorced / separated,0.00091,-0.00032,0.00208
+Housing: For free,0.00091,-0.00013,0.00419
+Employment Duration: Unemployed,0.00086,0.0,0.00233
+Loan Purpose: Business,0.00086,-0.00055,0.00346
+Personal Status & Sex: Male: married / widowed,0.00077,-0.00028,0.00428
+Credit History: All credits at this bank paid back duly,0.00065,-0.00034,0.0018
+Foreign Worker: Yes,0.00055,3e-05,0.00167
+Other Debtors / Guarantors: Co-applicant,0.00049,-0.00021,0.00119
+Other Installment Plans: Stores,0.00047,-0.00012,0.00195
+Foreign Worker: No,0.00023,6e-05,0.00063
+Loan Purpose: Repairs,0.00021,-8e-05,0.0005
+Job Category: Unemployed / unskilled - non-resident,0.00013,-8e-05,0.00026
+Loan Purpose: Domestic appliances,3e-05,0.0,0.0001
+Loan Purpose: Retraining,0.0,0.0,0.0
+Loan Purpose: Others,0.0,0.0,0.0

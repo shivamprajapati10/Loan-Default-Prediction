@@ -1,0 +1,73 @@
+{
+  "selected_model": "Random Forest (SMOTE)",
+  "selection_criterion": "Highest Stratified 5-Fold CV ROC-AUC",
+  "best_params": {
+    "model__n_estimators": 200,
+    "model__min_samples_leaf": 5,
+    "model__max_depth": 8
+  },
+  "cv_roc_auc_mean": 0.8048,
+  "cv_roc_auc_std": 0.0343,
+  "cv_pr_auc_mean": 0.6553,
+  "default_threshold": 0.5,
+  "optimal_cost_threshold": 0.3,
+  "cost_matrix": {
+    "fn_cost": 5,
+    "fp_cost": 1
+  },
+  "test_metrics_at_0_50": {
+    "accuracy": 0.765,
+    "precision_bad": 0.6182,
+    "recall_bad": 0.5667,
+    "f1_bad": 0.5913,
+    "roc_auc": 0.7902,
+    "pr_auc": 0.6286,
+    "tn": 119,
+    "fp": 21,
+    "fn": 26,
+    "tp": 34,
+    "total_cost": 151,
+    "avg_cost_per_applicant": 0.755
+  },
+  "test_metrics_at_optimal_threshold": {
+    "accuracy": 0.635,
+    "precision_bad": 0.4444,
+    "recall_bad": 0.8667,
+    "f1_bad": 0.5876,
+    "roc_auc": 0.7902,
+    "pr_auc": 0.6286,
+    "tn": 75,
+    "fp": 65,
+    "fn": 8,
+    "tp": 52,
+    "total_cost": 105,
+    "avg_cost_per_applicant": 0.525
+  },
+  "raw_features": [
+    "duration_months",
+    "credit_amount",
+    "installment_rate_percent",
+    "residence_since",
+    "age_years",
+    "existing_credits",
+    "dependents",
+    "checking_account_status",
+    "credit_history",
+    "purpose",
+    "savings_account_bonds",
+    "employment_since",
+    "personal_status_sex",
+    "other_debtors_guarantors",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "job",
+    "telephone",
+    "foreign_worker"
+  ],
+  "dataset_rows": 1000,
+  "train_rows": 800,
+  "test_rows": 200,
+  "random_state": 42,
+  "trained_at_utc": "2026-12-22T08:42:33.217066+00:00"
+}

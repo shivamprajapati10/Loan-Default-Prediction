@@ -1,0 +1,380 @@
+{
+  "shape": {
+    "rows": 1000,
+    "columns": 21
+  },
+  "target_column": "credit_risk",
+  "numeric_columns": [
+    "duration_months",
+    "credit_amount",
+    "installment_rate_percent",
+    "residence_since",
+    "age_years",
+    "existing_credits",
+    "dependents"
+  ],
+  "categorical_columns": [
+    "checking_account_status",
+    "credit_history",
+    "purpose",
+    "savings_account_bonds",
+    "employment_since",
+    "personal_status_sex",
+    "other_debtors_guarantors",
+    "property",
+    "other_installment_plans",
+    "housing",
+    "job",
+    "telephone",
+    "foreign_worker"
+  ],
+  "missing_values_total": 0,
+  "duplicate_rows": 0,
+  "unexpected_categories": {},
+  "invalid_non_positive_numeric": {},
+  "target_distribution": {
+    "Good": 700,
+    "Bad": 300
+  },
+  "target_distribution_pct": {
+    "Good": 70.0,
+    "Bad": 30.0
+  },
+  "imbalance_ratio_good_to_bad": 2.33,
+  "iqr_outliers": {
+    "duration_months": {
+      "q1": 12.0,
+      "q3": 24.0,
+      "iqr": 12.0,
+      "lower_bound": -6.0,
+      "upper_bound": 42.0,
+      "outlier_count": 70,
+      "outlier_pct": 7.0
+    },
+    "credit_amount": {
+      "q1": 1365.5,
+      "q3": 3972.25,
+      "iqr": 2606.75,
+      "lower_bound": -2544.62,
+      "upper_bound": 7882.38,
+      "outlier_count": 72,
+      "outlier_pct": 7.2
+    },
+    "installment_rate_percent": {
+      "q1": 2.0,
+      "q3": 4.0,
+      "iqr": 2.0,
+      "lower_bound": -1.0,
+      "upper_bound": 7.0,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    },
+    "residence_since": {
+      "q1": 2.0,
+      "q3": 4.0,
+      "iqr": 2.0,
+      "lower_bound": -1.0,
+      "upper_bound": 7.0,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    },
+    "age_years": {
+      "q1": 27.0,
+      "q3": 42.0,
+      "iqr": 15.0,
+      "lower_bound": 4.5,
+      "upper_bound": 64.5,
+      "outlier_count": 23,
+      "outlier_pct": 2.3
+    },
+    "existing_credits": {
+      "q1": 1.0,
+      "q3": 2.0,
+      "iqr": 1.0,
+      "lower_bound": -0.5,
+      "upper_bound": 3.5,
+      "outlier_count": 6,
+      "outlier_pct": 0.6
+    },
+    "dependents": {
+      "q1": 1.0,
+      "q3": 1.0,
+      "iqr": 0.0,
+      "lower_bound": 1.0,
+      "upper_bound": 1.0,
+      "outlier_count": 155,
+      "outlier_pct": 15.5
+    }
+  },
+  "default_rates_by_category": {
+    "checking_account_status": [
+      {
+        "code": "A11",
+        "label": "< 0 DM",
+        "count": 274,
+        "default_rate_pct": 49.27
+      },
+      {
+        "code": "A12",
+        "label": "0 - 200 DM",
+        "count": 269,
+        "default_rate_pct": 39.03
+      },
+      {
+        "code": "A13",
+        "label": ">= 200 DM / salary assignment",
+        "count": 63,
+        "default_rate_pct": 22.22
+      },
+      {
+        "code": "A14",
+        "label": "No checking account",
+        "count": 394,
+        "default_rate_pct": 11.68
+      }
+    ],
+    "credit_history": [
+      {
+        "code": "A30",
+        "label": "No credits taken / all paid back duly",
+        "count": 40,
+        "default_rate_pct": 62.5
+      },
+      {
+        "code": "A31",
+        "label": "All credits at this bank paid back duly",
+        "count": 49,
+        "default_rate_pct": 57.14
+      },
+      {
+        "code": "A32",
+        "label": "Existing credits paid back duly till now",
+        "count": 530,
+        "default_rate_pct": 31.89
+      },
+      {
+        "code": "A33",
+        "label": "Delay in paying off in the past",
+        "count": 88,
+        "default_rate_pct": 31.82
+      },
+      {
+        "code": "A34",
+        "label": "Critical account / other credits existing",
+        "count": 293,
+        "default_rate_pct": 17.06
+      }
+    ],
+    "savings_account_bonds": [
+      {
+        "code": "A61",
+        "label": "< 100 DM",
+        "count": 603,
+        "default_rate_pct": 35.99
+      },
+      {
+        "code": "A62",
+        "label": "100 - 500 DM",
+        "count": 103,
+        "default_rate_pct": 33.01
+      },
+      {
+        "code": "A65",
+        "label": "Unknown / no savings account",
+        "count": 183,
+        "default_rate_pct": 17.49
+      },
+      {
+        "code": "A63",
+        "label": "500 - 1000 DM",
+        "count": 63,
+        "default_rate_pct": 17.46
+      },
+      {
+        "code": "A64",
+        "label": ">= 1000 DM",
+        "count": 48,
+        "default_rate_pct": 12.5
+      }
+    ],
+    "employment_since": [
+      {
+        "code": "A72",
+        "label": "< 1 year",
+        "count": 172,
+        "default_rate_pct": 40.7
+      },
+      {
+        "code": "A71",
+        "label": "Unemployed",
+        "count": 62,
+        "default_rate_pct": 37.1
+      },
+      {
+        "code": "A73",
+        "label": "1 - 4 years",
+        "count": 339,
+        "default_rate_pct": 30.68
+      },
+      {
+        "code": "A75",
+        "label": ">= 7 years",
+        "count": 253,
+        "default_rate_pct": 25.3
+      },
+      {
+        "code": "A74",
+        "label": "4 - 7 years",
+        "count": 174,
+        "default_rate_pct": 22.41
+      }
+    ],
+    "purpose": [
+      {
+        "code": "A46",
+        "label": "Education",
+        "count": 50,
+        "default_rate_pct": 44.0
+      },
+      {
+        "code": "A410",
+        "label": "Others",
+        "count": 12,
+        "default_rate_pct": 41.67
+      },
+      {
+        "code": "A40",
+        "label": "Car (new)",
+        "count": 234,
+        "default_rate_pct": 38.03
+      },
+      {
+        "code": "A45",
+        "label": "Repairs",
+        "count": 22,
+        "default_rate_pct": 36.36
+      },
+      {
+        "code": "A49",
+        "label": "Business",
+        "count": 97,
+        "default_rate_pct": 35.05
+      },
+      {
+        "code": "A44",
+        "label": "Domestic appliances",
+        "count": 12,
+        "default_rate_pct": 33.33
+      },
+      {
+        "code": "A42",
+        "label": "Furniture / equipment",
+        "count": 181,
+        "default_rate_pct": 32.04
+      },
+      {
+        "code": "A43",
+        "label": "Radio / television",
+        "count": 280,
+        "default_rate_pct": 22.14
+      },
+      {
+        "code": "A41",
+        "label": "Car (used)",
+        "count": 103,
+        "default_rate_pct": 16.5
+      },
+      {
+        "code": "A48",
+        "label": "Retraining",
+        "count": 9,
+        "default_rate_pct": 11.11
+      }
+    ],
+    "housing": [
+      {
+        "code": "A153",
+        "label": "For free",
+        "count": 108,
+        "default_rate_pct": 40.74
+      },
+      {
+        "code": "A151",
+        "label": "Rent",
+        "count": 179,
+        "default_rate_pct": 39.11
+      },
+      {
+        "code": "A152",
+        "label": "Own",
+        "count": 713,
+        "default_rate_pct": 26.09
+      }
+    ]
+  },
+  "numeric_summary_by_risk": {
+    "duration_months_mean": {
+      "Bad": 24.86,
+      "Good": 19.21
+    },
+    "duration_months_median": {
+      "Bad": 24.0,
+      "Good": 18.0
+    },
+    "credit_amount_mean": {
+      "Bad": 3938.13,
+      "Good": 2985.46
+    },
+    "credit_amount_median": {
+      "Bad": 2574.5,
+      "Good": 2244.0
+    },
+    "installment_rate_percent_mean": {
+      "Bad": 3.1,
+      "Good": 2.92
+    },
+    "installment_rate_percent_median": {
+      "Bad": 4.0,
+      "Good": 3.0
+    },
+    "residence_since_mean": {
+      "Bad": 2.85,
+      "Good": 2.84
+    },
+    "residence_since_median": {
+      "Bad": 3.0,
+      "Good": 3.0
+    },
+    "age_years_mean": {
+      "Bad": 33.96,
+      "Good": 36.22
+    },
+    "age_years_median": {
+      "Bad": 31.0,
+      "Good": 34.0
+    },
+    "existing_credits_mean": {
+      "Bad": 1.37,
+      "Good": 1.42
+    },
+    "existing_credits_median": {
+      "Bad": 1.0,
+      "Good": 1.0
+    },
+    "dependents_mean": {
+      "Bad": 1.15,
+      "Good": 1.16
+    },
+    "dependents_median": {
+      "Bad": 1.0,
+      "Good": 1.0
+    }
+  },
+  "generated_charts": [
+    "reports\\figures\\01_target_distribution.png",
+    "reports\\figures\\02_numerical_distributions.png",
+    "reports\\figures\\03_numerical_boxplots_by_risk.png",
+    "reports\\figures\\04_correlation_heatmap.png",
+    "reports\\figures\\05_default_rate_by_categories.png"
+  ]
+}
